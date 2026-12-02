@@ -45,6 +45,8 @@ A curated list of iPhone and iPad apps you **buy once and own forever** — no s
 - [Mochi](https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=gh_aipo_en_us&mt=8) - Cute, cozy checklist with 100 skins and interactive widgets; free base, one-time unlock. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/mochi.html)
 - [LockHour Pro](https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=gh_aipo_en_us&mt=8) - Timed hard-blocking of distracting apps via Apple Screen Time; Hard Mode prevents early exit. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/lockhour.html)
 
+- [Segno: Sign PDF & Fill Forms](https://apps.apple.com/us/app/id6837982334) - Fill and sign PDFs on iPhone, reuse form templates, and unlock all features with a one-time purchase.
+
 ## Money & Travel
 
 - [Trip Boss](https://apps.apple.com/app/id6449498509) - Travel expense manager with pay-once pricing.
