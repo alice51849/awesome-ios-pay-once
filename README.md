@@ -28,6 +28,7 @@ A curated list of iPhone and iPad apps you **buy once and own forever** — no s
 
 ## Photo & Media
 
+- [Glimshelf](https://apps.apple.com/app/id6802456311) - Comic reader for local files and Kavita or Komga libraries; a lifetime Pro unlock removes the five-book offline server download limit.
 - [Halide Mark II](https://apps.apple.com/app/id1581000585) - Pro manual camera available as a one-time purchase option.
 - [Darkroom](https://apps.apple.com/app/id953286746) - Photo and video editor with a one-time unlock option.
 - [PicClear](https://apps.apple.com/app/id6780223070) - Find duplicate photos, similar bursts, and large videos in one on-device scan; review before deleting. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/picclear.html)
