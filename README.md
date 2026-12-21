@@ -66,6 +66,7 @@ A curated list of iPhone and iPad apps you **buy once and own forever** — no s
 
 ## Kids & Learning
 
+- [Bubble Ocean Friends](https://apps.apple.com/app/id6835361966) - Paid-upfront offline sea-animal adventure for ages 6 to 8 across 13 ocean zones and 64 stages, featuring an illustrated Friend Book that speaks 37 creature names in English, Japanese, and Korean; ad-free, no in-app purchases, and no data collected.
 - [Endless Alphabet](https://apps.apple.com/app/id591626572) - Vocabulary and letter-sound app, pay-once.
 - [Lumi Bopomofo](https://apps.apple.com/app/id6773017109) - Learn all 37 Zhuyin symbols through tracing, tone games, and blending; ad-free, no data collected. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofo.html)
 - [Lumi Bopomofo Pro](https://apps.apple.com/app/id6775773117) - Paid-upfront Zhuyin phonics adventure for children; ad-free. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofopro.html)
