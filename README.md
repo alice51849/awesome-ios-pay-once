@@ -63,6 +63,7 @@ A curated list of iPhone and iPad apps you **buy once and own forever** — no s
 - [Streaks](https://apps.apple.com/app/id963034692) - Habit tracker sold as a one-time purchase.
 - [Cyca](https://apps.apple.com/us/app/id6782251621?pt=118326163&ct=gh_aipo_en_us&mt=8) - Private, on-device period and cycle tracker; no account, no cloud, no data sharing. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/cyca.html)
 - [Sereno](https://apps.apple.com/us/app/id6788236641?pt=118326163&ct=gh_aipo_en_us&mt=8) - Curated sleep and focus soundscapes with a per-layer mixer and sleep timer. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/sereno.html)
+- [AI Health Export](https://apps.apple.com/us/app/ai-health-export/id6754156359) - Export Apple Health data as CSV on iPhone and iPad. Lifetime Export is a one-time unlock, and the optional Health Chat subscription is separate.
 
 ## Kids & Learning
 
